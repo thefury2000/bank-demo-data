@@ -1,0 +1,146 @@
+{
+  "profile": {
+    "customer_id": "demo-001",
+    "name": "Alex Doe",
+    "currency": "GBP"
+  },
+  "accounts": [
+    {
+      "account_id": "acc-checking-001",
+      "type": "current",
+      "name": "Everyday Current Account",
+      "institution": "Demo Bank UK",
+      "sort_code": "12-34-56",
+      "account_number_masked": "****1234",
+      "iban": "GB00DEMO12345600123456",
+      "current_balance": 1342.75,
+      "available_balance": 1289.25,
+      "currency": "GBP"
+    },
+    {
+      "account_id": "acc-savings-001",
+      "type": "savings",
+      "name": "Instant Access Saver",
+      "institution": "Demo Bank UK",
+      "sort_code": "12-34-56",
+      "account_number_masked": "****5678",
+      "iban": "GB00DEMO12345600567890",
+      "current_balance": 8200.0,
+      "available_balance": 8200.0,
+      "currency": "GBP"
+    },
+    {
+      "account_id": "acc-cc-001",
+      "type": "credit_card",
+      "name": "Platinum Credit Card",
+      "institution": "Demo Bank UK",
+      "account_number_masked": "****9012",
+      "statement_balance": 642.13,
+      "minimum_due": 45.0,
+      "due_date": "2025-08-25",
+      "credit_limit": 5000.0,
+      "available_credit": 4357.87,
+      "currency": "GBP"
+    }
+  ],
+  "loans": [
+    {
+      "loan_id": "loan-personal-001",
+      "type": "personal_loan",
+      "name": "Personal Loan",
+      "institution": "Demo Bank UK",
+      "original_principal": 10000.0,
+      "outstanding_principal": 4735.5,
+      "interest_rate_apr": 6.9,
+      "next_payment_due_date": "2025-08-22",
+      "next_payment_amount": 225.0,
+      "currency": "GBP"
+    }
+  ],
+  "regular_payments": {
+    "direct_debits": [
+      {
+        "merchant": "Bulb Energy",
+        "amount": 98.5,
+        "frequency": "monthly",
+        "next_collection_date": "2025-08-17",
+        "account_id": "acc-checking-001"
+      },
+      {
+        "merchant": "Spotify",
+        "amount": 10.99,
+        "frequency": "monthly",
+        "next_collection_date": "2025-08-17",
+        "account_id": "acc-checking-001"
+      }
+    ],
+    "standing_orders": [
+      {
+        "name": "Savings Sweep",
+        "amount": 250.0,
+        "frequency": "monthly",
+        "next_execution_date": "2025-08-17",
+        "from_account_id": "acc-checking-001",
+        "to_account_id": "acc-savings-001"
+      }
+    ]
+  },
+  "transactions": [
+    {
+      "account_id": "acc-checking-001",
+      "posted_date": "2025-08-11",
+      "description": "Pret A Manger",
+      "category": "Food & Drink",
+      "amount": -7.45,
+      "currency": "GBP",
+      "balance_after": 1342.75
+    },
+    {
+      "account_id": "acc-checking-001",
+      "posted_date": "2025-08-10",
+      "description": "Tesco Superstore",
+      "category": "Groceries",
+      "amount": -52.3,
+      "currency": "GBP",
+      "balance_after": 1350.2
+    },
+    {
+      "account_id": "acc-checking-001",
+      "posted_date": "2025-08-09",
+      "description": "Salary ACME Ltd",
+      "category": "Income",
+      "amount": 3200.0,
+      "currency": "GBP",
+      "balance_after": 1402.5
+    },
+    {
+      "account_id": "acc-cc-001",
+      "posted_date": "2025-08-08",
+      "description": "Amazon Marketplace",
+      "category": "Shopping",
+      "amount": -34.99,
+      "currency": "GBP"
+    },
+    {
+      "account_id": "acc-cc-001",
+      "posted_date": "2025-08-05",
+      "description": "Shell Service Station",
+      "category": "Transport",
+      "amount": -68.2,
+      "currency": "GBP"
+    },
+    {
+      "account_id": "acc-savings-001",
+      "posted_date": "2025-08-01",
+      "description": "Interest",
+      "category": "Interest",
+      "amount": 3.41,
+      "currency": "GBP",
+      "balance_after": 8200.0
+    }
+  ],
+  "metadata": {
+    "generated_at": "2025-08-12",
+    "notes": "Synthetic dataset for LLM demos. Amounts in GBP. Dates are ISO 8601."
+  }
+}
